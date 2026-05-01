@@ -1,0 +1,23 @@
+diff --git a/toolz/itertoolz.py b/toolz/itertoolz.py
+index 354ecf2..a601fb1 100644
+--- a/toolz/itertoolz.py
++++ b/toolz/itertoolz.py
+@@ -54,16 +54,15 @@ def accumulate(binop, seq, initial=no_default):
+     See Also:
+         itertools.accumulate :  In standard itertools for Python 3.2+
+     """
+-    seq = iter(seq)
+     if initial == no_default:
+         try:
+-            result = next(seq)
++            result = next(iter(seq))
+         except StopIteration:
+             return
+     else:
+         result = initial
+     yield result
+-    for elem in seq:
++    for elem in itertools.islice(seq, 1, None):
+         result = binop(result, elem)
+         yield result
+ 

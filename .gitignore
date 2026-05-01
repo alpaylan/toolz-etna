@@ -7,3 +7,22 @@ bench/shakespeare.txt
 *.sw?
 .DS_STORE
 \.tox/
+
+# etna-ify additions
+progress.jsonl
+.hegel/
+.pytest_cache/
+.ruff_cache/
+etna/__pycache__/
+etna/.venv/
+etna/dist/
+etna/*.egg-info/
+/.hegel
+/etna.log
+/progress.jsonl
+/.marauders
+/uv.lock
+/etna/.venv
+/etna/etna.log
+/etna/.hypothesis
+__pycache__/

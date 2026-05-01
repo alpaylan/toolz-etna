@@ -1,0 +1,22 @@
+diff --git a/toolz/itertoolz.py b/toolz/itertoolz.py
+index 354ecf2..610144d 100644
+--- a/toolz/itertoolz.py
++++ b/toolz/itertoolz.py
+@@ -297,16 +297,7 @@ def isdistinct(seq):
+     >>> isdistinct("World")
+     True
+     """
+-    if iter(seq) is seq:
+-        seen = set()
+-        seen_add = seen.add
+-        for item in seq:
+-            if item in seen:
+-                return False
+-            seen_add(item)
+-        return True
+-    else:
+-        return len(seq) == len(set(seq))
++    return len(seq) == len(set(seq))
+ 
+ 
+ def take(n, seq):
