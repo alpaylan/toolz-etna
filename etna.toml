@@ -1,6 +1,7 @@
 name = "toolz"
 description = "Pure-Python functional utilities — bug fixes mined from upstream history."
 language = "python"
+strategies = ["hypothesis", "crosshair"]
 crate = "toolz"
 base_commit = "568c2b8393973cd172a466546c9d95779c452438"
 
