@@ -32,16 +32,16 @@ Total mutations: 8
 
 ## Framework Coverage
 
-| Property | proptest | quickcheck | crabcheck | hegel |
-|----------|---------:|-----------:|----------:|------:|
-| `AccumulateOnIterators` | ✓ | ✓ | ✓ | ✓ |
-| `DissocMissingKeyOk` | ✓ | ✓ | ✓ | ✓ |
-| `FoldChunksizeOneRejected` | ✓ | ✓ | ✓ | ✓ |
-| `IsdistinctOnIterators` | ✓ | ✓ | ✓ | ✓ |
-| `JoinRightDefaultIterates` | ✓ | ✓ | ✓ | ✓ |
-| `MergeWithCustomMapping` | ✓ | ✓ | ✓ | ✓ |
-| `PartitionAllValidatesLength` | ✓ | ✓ | ✓ | ✓ |
-| `TopkZeroKeyAccepted` | ✓ | ✓ | ✓ | ✓ |
+| Property | hypothesis | crosshair |
+|----------|---------:|--------:|
+| `AccumulateOnIterators` | ✓ | ✓ |
+| `DissocMissingKeyOk` | ✓ | ✓ |
+| `FoldChunksizeOneRejected` | ✓ | ✓ |
+| `IsdistinctOnIterators` | ✓ | ✓ |
+| `JoinRightDefaultIterates` | ✓ | ✓ |
+| `MergeWithCustomMapping` | ✓ | ✓ |
+| `PartitionAllValidatesLength` | ✓ | ✓ |
+| `TopkZeroKeyAccepted` | ✓ | ✓ |
 
 ## Bug Details
 
